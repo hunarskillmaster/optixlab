@@ -1,0 +1,6 @@
+{
+  "name": "OptixLab CV",
+  "description": "Real-time computer vision camera filter studio with 24 hand-interactive visual effects and MediaPipe gesture tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
